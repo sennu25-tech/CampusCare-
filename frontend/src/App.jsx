@@ -20,7 +20,7 @@ async function handleSubmit(e) {
 
   try {
     const response = await fetch(
-      'http://localhost:5000/api/complaints',
+      'https://campuscare-backend-cjfj.onrender.com/api/complaints',
       {
         method: 'POST',
         headers: {
